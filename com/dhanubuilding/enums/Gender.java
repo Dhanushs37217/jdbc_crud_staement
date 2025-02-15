@@ -1,0 +1,9 @@
+package com.dhanubuilding.enums;
+
+/**
+ * @author abhishekvermaa10
+ *
+ */
+public enum Gender {
+	M, F
+}
