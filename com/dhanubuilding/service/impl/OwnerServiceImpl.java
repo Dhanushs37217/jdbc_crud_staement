@@ -1,9 +1,5 @@
 package com.dhanubuilding.service.impl;
 
-import java.time.LocalDate;
-import java.util.List;
-import java.util.Objects;
-
 import com.dhanubuilding.dto.OwnerDTO;
 import com.dhanubuilding.exception.DuplicateOwnerException;
 import com.dhanubuilding.exception.OwnerNotFoundException;
@@ -11,10 +7,11 @@ import com.dhanubuilding.repository.OwnerRepository;
 import com.dhanubuilding.repository.impl.OwnerRepositoryImpl;
 import com.dhanubuilding.service.OwnerService;
 
-/**
- * @author abhishekvermaa10
- *
- */
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Objects;
+
+
 public class OwnerServiceImpl implements OwnerService {
 	private OwnerRepository ownerRepository;
 	private static final String OWNER_ALREADY_EXISTS = "Owner already exists with ownerId ";

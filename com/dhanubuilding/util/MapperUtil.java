@@ -1,16 +1,12 @@
 package com.dhanubuilding.util;
 
-import java.sql.ResultSet;
-import java.sql.SQLException;
-
 import com.dhanubuilding.dto.OwnerDTO;
 import com.dhanubuilding.enums.Gender;
 import com.dhanubuilding.enums.PetType;
 
-/**
- * @author abhishekvermaa10
- *
- */
+import java.sql.ResultSet;
+import java.sql.SQLException;
+
 public class MapperUtil {
 	private MapperUtil() {
 

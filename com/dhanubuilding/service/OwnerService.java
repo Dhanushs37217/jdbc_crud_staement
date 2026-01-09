@@ -1,16 +1,12 @@
 package com.dhanubuilding.service;
 
-import java.time.LocalDate;
-import java.util.List;
-
 import com.dhanubuilding.dto.OwnerDTO;
 import com.dhanubuilding.exception.DuplicateOwnerException;
 import com.dhanubuilding.exception.OwnerNotFoundException;
 
-/**
- * @author abhishekvermaa10
- *
- */
+import java.time.LocalDate;
+import java.util.List;
+
 public interface OwnerService {
 	void saveOwner(OwnerDTO ownerDTO) throws DuplicateOwnerException;
 

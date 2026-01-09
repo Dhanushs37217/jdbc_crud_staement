@@ -11,10 +11,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-/**
- * @author abhishekvermaa10
- *
- */
 public class OwnerRepositoryImpl implements OwnerRepository {
 	private static final String DATABASE_DRIVER = "com.mysql.cj.jdbc.Driver";
 	private static final String DATABASE_URL = "jdbc:mysql://localhost:3306/petistaan_jdbc";

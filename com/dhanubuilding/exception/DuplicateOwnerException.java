@@ -1,9 +1,6 @@
 package com.dhanubuilding.exception;
 
-/**
- * @author abhishekvermaa10
- *
- */
+
 public class DuplicateOwnerException extends Exception {
 	private static final long serialVersionUID = 1L;
 

@@ -1,25 +1,21 @@
 package com.dhanubuilding;
 
-import java.io.IOException;
-import java.time.LocalDate;
-import java.util.List;
-import java.util.Scanner;
-
 import com.dhanubuilding.dto.OwnerDTO;
 import com.dhanubuilding.service.OwnerService;
 import com.dhanubuilding.service.impl.OwnerServiceImpl;
 import com.dhanubuilding.util.InputUtil;
 
-/**
- * @author abhishekvermaa10
- *
- */
-public class Demo {
+import java.io.IOException;
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Scanner;
+
+public class MainJava {
 	private OwnerService ownerService;
 
 	public static void main(String[] args) throws IOException {
-		Demo demo = new Demo();
-		demo.run(args);
+		MainJava mainJava = new MainJava();
+		mainJava.run(args);
 	}
 
 	public void run(String... args) {

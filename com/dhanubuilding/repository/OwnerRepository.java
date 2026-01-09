@@ -1,14 +1,10 @@
 package com.dhanubuilding.repository;
 
+import com.dhanubuilding.dto.OwnerDTO;
+
 import java.time.LocalDate;
 import java.util.List;
 
-import com.dhanubuilding.dto.OwnerDTO;
-
-/**
- * @author abhishekvermaa10
- *
- */
 public interface OwnerRepository {
 	void saveOwner(OwnerDTO owner);
 
